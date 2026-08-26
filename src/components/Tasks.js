@@ -39,6 +39,7 @@ export const Tasks = () => {
           <li key={`${task.id}`}>
             <Checkbox id={task.id} taskDesc={task.task} />
             <span>{task.task}</span>
+            {task.date && <span className="task__date">{task.date}</span>}
           </li>
         ))}
       </ul>
